@@ -5,7 +5,11 @@
 }
 ---
 <br>
-I was the guest artist at a spoken word event organized by Anthony Huen as part of the HKUArts Being Human Festival. My childhood memories of the venue, Villa Haw Par 虎豹別墅, center around the colorful murals with vivid scenes of torture from the eighteen layers of hell.
+I was the guest artist at a spoken word event organized by Anthony Huen as part of the HKUArts Being Human Festival at Villa Haw Par 虎豹別墅, a historic mansion built by Aw Boon Haw 胡文虎, of Tiger Balm 萬金油 fame. My childhood memories of the place center around colorful murals with vivid scenes of torture from the eighteen layers of hell.
+<br>
+![statue of a tiger dressed in a yellow suit with black stripes](/images/villa_haw_par_tiger_statue.jpg)
+<br>
+![concrete bench with a tiger on it, and the words TIGERBALM 萬金油 and ](/images/villa_haw_par_bench.jpg)
 <br>
 ![round stained glass entrance with the Chinese characters 虎豹別墅](/images/villa_haw_par_entrance.jpg)
 <br>
@@ -35,6 +39,7 @@ An evening of authentic poetry, song, dialogue, community and contemplation.
 <br>
 ![A two-story mansion in the dark, lit from the inside, with white, blue and green stained glass windows and traditional Chinese roofing in the foreground. A taller, modern building with diagonally arranged square tiles and several stories of railing stands behind it.](/images/villa_haw_par_nighttime.jpg)
 <br>
+[edited on November 30, 2026 to add 2 images and description of the villa's first owner]
 
 
 
